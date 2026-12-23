@@ -1,0 +1,68 @@
+{
+  "1_spellchecker_metrics": {
+    "TP": 11,
+    "FP": 1,
+    "FN": 0,
+    "precision": 0.9167,
+    "recall": 1.0,
+    "f1": 0.9565
+  },
+  "2_qa_ie_metrics": {
+    "TP": 10,
+    "FP": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "exact_match": 1.0
+  },
+  "3_summarization_rouge": {
+    "rouge_1_precision": 0.7143,
+    "rouge_1_recall": 0.75,
+    "rouge_1_f1": 0.7317,
+    "rouge_l_f1": 0.6829
+  },
+  "4_translation_bleu_chrf": {
+    "KA_to_EN_BLEU": 0.8776,
+    "KA_to_EN_chrF": 0.958,
+    "EN_to_KA_BLEU": 1.0,
+    "EN_to_KA_chrF": 1.0
+  },
+  "5_speech_asr_wer_cer": {
+    "WER": 0.4,
+    "CER": 0.3485,
+    "word_accuracy": 0.6
+  },
+  "6_error_analysis_log": [
+    {
+      "category": "მორფოლოგიური (OOV False Positive)",
+      "module": "Spellchecker",
+      "detail": "ლექსიკონს მიღმა სწორი სიტყვა 'ტექნოლოგიები' შეცდომით შეიცვალა 'ტექნოლოგიური'-ით"
+    },
+    {
+      "category": "სემანტიკური (ლექსიკური სინონიმია MT-ში)",
+      "module": "Machine Translation",
+      "detail": "'პარლამენტმა კანონპროექტი დაამტკიცა.' -> სისტემა: 'The parliament approved the bill.' | ეტალონი: 'The parliament passed the bill.'"
+    },
+    {
+      "category": "აკუსტიკური (მაღალი ხმაური)",
+      "module": "ASR (MFCC)",
+      "detail": "სიტყვა 'კანონი' მაღალი ხმაურის გამო ამოიცნო როგორც 'ენა' (მანძილი=17.651)"
+    },
+    {
+      "category": "აკუსტიკური (მაღალი ხმაური)",
+      "module": "ASR (MFCC)",
+      "detail": "სიტყვა 'სისტემა' მაღალი ხმაურის გამო ამოიცნო როგორც 'ენა' (მანძილი=16.71)"
+    },
+    {
+      "category": "აკუსტიკური (მაღალი ხმაური)",
+      "module": "ASR (MFCC)",
+      "detail": "სიტყვა 'ალგორითმი' მაღალი ხმაურის გამო ამოიცნო როგორც 'კანონი' (მანძილი=17.107)"
+    },
+    {
+      "category": "აკუსტიკური (მაღალი ხმაური)",
+      "module": "ASR (MFCC)",
+      "detail": "სიტყვა 'სტუდენტი' მაღალი ხმაურის გამო ამოიცნო როგორც 'ენა' (მანძილი=16.979)"
+    }
+  ]
+}
